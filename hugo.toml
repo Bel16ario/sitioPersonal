@@ -1,6 +1,6 @@
 baseURL = "https://belaunzaran.com/"
-languageCode = "en-us"
-title = "Luca Belaunzarán - Aerospace Engineer"
+languageCode = "en-gb"
+title = "Luca Belaunzarán - Aerospace Engineering"
 theme = "terminal"
 
 [sitemap]
@@ -9,12 +9,11 @@ theme = "terminal"
   filename = "sitemap.xml"
 
 [params]
-  contentTypeName = "posts"
   themeColor = "orange"
   showMenuItems = 7
   fullWidthTheme = false
   centerTheme = true
-  Subtitle = "Luca Belaunzarán - Aerospace Engineering student at UNAM specializing in aeroservoelasticity and morphic wings."
+  Subtitle = "Luca Belaunzarán - Aerospace Engineering student at UNAM specializing in aeroservoelasticity and morphing wings."
 
 [[menu.main]]
   name = "Home"
@@ -23,33 +22,33 @@ theme = "terminal"
 
 
 [[menu.main]]
-  name = "Projects"
-  url = "/projects"
+  name = "Research"
+  url = "/research/"
   weight = 2
 
 [[menu.main]]
-  name = "Skills"
-  url = "/skills"
+  name = "Education"
+  url = "/education/"
   weight = 3
 
 [[menu.main]]
-  name = "Education"
-  url = "/education"
+  name = "Projects"
+  url = "/projects/"
   weight = 4
 
 [[menu.main]]
-  name = "Languages"
-  url = "/languages"
+  name = "Skills & Languages"
+  url = "/skills/"
   weight = 5
 
 [[menu.main]]
-  name = "Contact"
-  url = "/contact"
+  name = "About"
+  url = "/about/"
   weight = 6
 
 [[menu.main]]
-  name = "About"
-  url = "/about"
+  name = "Contact"
+  url = "/contact/"
   weight = 7
 
 [markup]
