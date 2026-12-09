@@ -13,7 +13,7 @@ theme = "terminal"
   showMenuItems = 7
   fullWidthTheme = false
   centerTheme = true
-  Subtitle = "Luca Belaunzarán - Aerospace Engineering student at UNAM specializing in aeroservoelasticity and morphing wings."
+  Subtitle = "Luca Belaunzarán - Aerospace Engineering student at UNAM specialising in aeroservoelasticity and morphing wings."
 
 [[menu.main]]
   name = "Home"

@@ -11,7 +11,7 @@ description: "Luca Belaunzarán's education. Aerospace Engineering at UNAM (Mexi
 ### Mexico City · 2021–present
 
 Aerospace Engineering — Aeronautical track - GPA 8.83/10.0  
-[Bachelor's thesis in progress](/research/#tesis)  
+[Bachelor's thesis in progress](/research/#thesis)  
 Expected graduation May 2027
 
 </div>
