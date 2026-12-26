@@ -1,7 +1,7 @@
 ---
 title: "Contact"
 draft: false
-description: "Contact Luca Belaunzarán. Email, GitHub, LinkedIn, CV"
+description: "Contact Luca Belaunzarán. Email, GitHub, CV"
 ---
 
 ## Get in touch
