@@ -6,6 +6,8 @@ description: "Contact Luca Belaunzarán. Email, GitHub, LinkedIn, CV"
 
 ## Get in touch
 
+Email (preferred): [luca@belaunzaran.mx](mailto:luca@belaunzaran.mx)
+
 Email: [lucabelaunzaran@gmail.com](mailto:lucabelaunzaran@gmail.com)
 
 ## Profiles
